@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["server.mjs"],
+  "env": {
+    "DSH_BRIDGE_ROOT": "/path/to/dsh-agy-bridge"
+  },
+  "restart_policy": "always",
+  "display_name": "DSH 监看",
+  "description": "实时查看 DeepSeek Harness 后台任务：进度、提问、产出，可直接答复、打断、结束与归档管理。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allowsUserInteractions": true
+  },
+  "ui_config": {
+    "display_name": "DSH 监看",
+    "views": [
+      { "path": "/", "entrypoint": "SIDECAR_UI_ENTRYPOINT_SIDEBAR", "title": "DSH 监看" },
+      { "path": "/", "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE", "title": "DSH 监看" }
+    ]
+  }
+}

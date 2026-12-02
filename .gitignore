@@ -1,0 +1,8 @@
+jobs/
+jobs-archive/
+node_modules/
+*.log
+preview.*
+selftest.*
+.DS_Store
+Thumbs.db

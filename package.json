@@ -1,0 +1,13 @@
+{
+  "name": "dsh-agy-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "跨 agent 派活的门铃式 bridge：零 Linux 依赖，Antigravity 走 Additional Terms §6 合规闸",
+  "bin": { "dsh-agy-bridge": "bridge.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT"
+}
